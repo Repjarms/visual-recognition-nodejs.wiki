@@ -4,8 +4,8 @@ There are two exercises available to get you started with the Visual Recognition
 
 ### Use the Service through a Pre-built application
 
-<link to pre-built>
+[Access the Instructions] (link)
 
 ### Use the Service using the Command Line
 
-<link to CLI>
+[Access the Instructions](link)
