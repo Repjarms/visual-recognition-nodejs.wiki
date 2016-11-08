@@ -8,4 +8,4 @@ There are two exercises available to get you started with the Visual Recognition
 
 ### Use the Service using the Command Line
 
-[Access the Instructions](link)
+[Access the Instructions](https://github.com/Repjarms/visual-recognition-nodejs/wiki/CLI)
