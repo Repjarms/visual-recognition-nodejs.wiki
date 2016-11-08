@@ -86,3 +86,8 @@ The response from the service should look something like this:
 }
 ```
 In this response, the identified classes are returned inside the `classes` array, and include the identified class, the `score` or confidence in that class, and the hierarchy of that class, if applicable.
+
+
+# Train a custom classifier
+
+# Classify an image against the new classifier
