@@ -4,7 +4,7 @@ There are two exercises available to get you started with the Visual Recognition
 
 ### Use the Service through a Pre-built application
 
-[Access the Instructions] (link)
+[Access the Instructions] (https://github.com/Repjarms/visual-recognition-nodejs/wiki/Pre-Built-App)
 
 ### Use the Service using the Command Line
 
