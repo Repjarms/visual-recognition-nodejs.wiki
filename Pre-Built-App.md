@@ -34,8 +34,8 @@ To train the service to specifically classify a fruitbowl, we are going to use t
 
 Download and select the following .zip files for the classifier:
 
-Positive Class #1 (leftmost box) - watson-labs.mybluemix.net/data/fruitbowl.zip
-Negative Class   (rightmost box) - watson-labs.mybluemix.net/data/not-fruit-bowls.zip
+Positive Class #1 (leftmost box) - [watson-labs.mybluemix.net/data/fruitbowl.zip](watson-labs.mybluemix.net/data/fruitbowl.zip)
+Negative Class   (rightmost box) - [watson-labs.mybluemix.net/data/not-fruit-bowls.zip](watson-labs.mybluemix.net/data/fruitbowl.zip)
 
 Once the two zip files are included, name the classifier "fruitbowl" and select the "Train your classifier" button
 
