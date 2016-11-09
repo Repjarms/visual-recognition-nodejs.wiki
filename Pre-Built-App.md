@@ -18,11 +18,11 @@ The application is composed of two sections, a "Try" section and a "Train" secti
 
 Test out the existing service by selecting one of the provided images or pasting a URL for an image of your choice. You will see the service respond with a collection of recognized attributes about the image.
 
-Next, try running the following image through the classifier:
+Next, try running the following image through the classifier by pasting the URL into the "Try" panel.
 
-![](http://chicago.cubs.mlb.com/chc/images/ballpark/480x200_wrigley_field.jpg)
+https://github.com/watson-developer-cloud/doc-tutorial-downloads/raw/master/visual-recognition/fruitbowl.jpg
 
-You'll see that it's recognized some general attributes about the image, but we want it to be able to specifically recognize it as LABEL. To do that, we will need to train a customer classifier.
+You'll see that it's recognized some general attributes about the image, but we want it to be able to specifically recognize it as a "fruitbowl". To do that, we will need to train a customer classifier.
 
 # Training a Custom Classifier in the Starter App
 
@@ -30,9 +30,16 @@ Navigate over to the "Train" window in the application.
 
 Here, you will see a collection of training sets that have been provided for you. If you select any one of these, you will see that set expand to show a series of classes that will be trained, as well as negative examples of that group. For example, the `Dog Breeds` classifier contains 4 classes of dogs to be identified, as well as a negative example data set of `Non-dogs`.
 
-To train the service to specifically classify LABEL, we are going to select the CLASSIFIER classifier. On the expanded view which shows the classes and their data sets, click the "Select All" link, and select the `Train Your Classifier` button. This will send the payload of image sets to the training endpoint of the Visual Recognition API, and will start the training process.
+To train the service to specifically classify a fruitbowl, we are going to use two collections of images to teach Watson what to recognize when classifying a fruitbowl. Click on the "Use your Own" box, and afterward a series of boxes will appear to allow you to upload .zip files for the classes.
 
-The classifier may take a couple minutes to train, and once it is complete the application will update to allow you to submit new images against that classifier. If you submit the original image for LABEL that we used, you will see that it will be specifically classified based on our new training!
+Download and select the following .zip files for the classifier:
+
+Positive Class #1 (leftmost box) - watson-labs.mybluemix.net/data/fruitbowl.zip
+Negative Class   (rightmost box) - watson-labs.mybluemix.net/data/not-fruit-bowls.zip
+
+Once the two zip files are included, name the classifier "fruitbowl" and select the "Train your classifier" button
+
+The classifier may take a couple minutes to train, and once it is complete the application will update to allow you to submit new images against that classifier. If you submit the original image that we used in the new prompt on the "Train" window, you will see that it will be specifically classified based on our new training!
 
 # What do I do now?
 
